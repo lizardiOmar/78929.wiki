@@ -15,6 +15,6 @@ CREATE TABLE ginecologas (
   PRIMARY KEY (idginecologa)
 );
 ````
-Esta tabla relaciona a las demás entidades pus funge como el usuario principal de la aplicación.  
+Esta tabla relaciona a las demás entidades pues funge como el usuario principal de la aplicación.  
 ***
 
