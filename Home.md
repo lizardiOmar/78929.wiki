@@ -19,7 +19,7 @@ FACULTAD DE ESTADÍSTICA E INFORMÁTICA - LICENCIATURA EN TECNOLOGÍAS COMPUTACI
 ### [JavaScript](https://github.com/lizardiOmar/78929/wiki/JavaScript:-01-Iniciar-sesi%C3%B3n)
 ### [PostgreSQL](https://github.com/lizardiOmar/78929/wiki/PostgreSQL:-Iniciar-sesi%C3%B3n)
 ## 02: Cerrar sesión
-### [Java](#)
+### [Java](https://github.com/lizardiOmar/78929/wiki/POST:-Cerrar-sesi%C3%B3n)
 ### [HTML](#)
 ### [CSS](#)
 ### [JavaScript](#)
