@@ -1,4 +1,4 @@
-La plantilla de Velocity que se encarga del [formulario de inicio de sesión](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/login.vm) utiliza [CSS](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/public/CSS/Login.css), [JavaScript](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/public/JS/Login.js) y elementos de Bootstrap, estéticamente tiene este diseño:
+La plantilla de Velocity que se encarga del [formulario de inicio de sesión](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/login.vm) utiliza [CSS](https://github.com/lizardiOmar/78929/wiki/CSS:-Login), [JavaScript](https://github.com/lizardiOmar/78929/wiki/JavaScript:-01-Iniciar-sesi%C3%B3n) y elementos de Bootstrap, estéticamente tiene este diseño:
 ![image](https://user-images.githubusercontent.com/71732399/172777698-d82cae17-0c8b-4dd7-8708-cd8309d4e9e8.png)
 El código que corresponde a esta plantilla es:
 
