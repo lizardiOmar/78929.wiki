@@ -1,2 +1,68 @@
 La plantilla de Velocity que se encarga del [formulario de inicio de sesión](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/login.vm) utiliza [CSS](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/public/CSS/Login.css), [JavaScript](https://github.com/lizardiOmar/78929/blob/main/Ginelife/src/main/resources/public/JS/Login.js) y elementos de Bootstrap, estéticamente tiene este diseño:
 ![image](https://user-images.githubusercontent.com/71732399/172777698-d82cae17-0c8b-4dd7-8708-cd8309d4e9e8.png)
+El código que corresponde a esta plantilla es:
+
+***
+````html
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <title>Ginelife: Iniciar sesión</title>
+        <meta name='Ginelife: Iniciar sesión' content='width=device-width, initial-scale=1'>
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+        <!-- Axios -->
+        <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+        <!-- CSS -->
+        <link rel='stylesheet' type='text/css' media='screen' href='https://ginelife-mx.herokuapp.com/public/CSS/Login.css'>
+    </head>
+    <body  class="d-flex flex-column min-vh-100 text-center" style="background-color: #ffcccc;">
+        <div class="container d-flex align-items-center justify-content-center" style="width:100%; height:85vh;">
+            <div class="rounded-2" style="background-color: #ffe6e6; width:50%; height: 90%;">
+                <div class="row justify-content-center">
+                    <img src="https://ginelife-mx.herokuapp.com/public/IMG/Logo.png" alt="Ginelife" id="logo">
+                </div>
+                <div class="row text-center">
+                    <p class="fs-5" style="color:#996600">Tu salud es nuestra prioridad.</p>
+                </div>
+                <div class="row">
+                    <p class="fw-bold fs-6">Correo electrónico:</p>
+                </div>
+                <div class="row justify-content-center">
+                    <input type="text" id="correo" name="correo" required style="width: 50%;">
+                </div>
+                <div class="row ">
+                    <p class="fw-bold fs-6">Contraseña:</p>
+                </div>
+                <div class="row justify-content-center">
+                    <input type="password" id="clave" name="clave" required style="width: 50%;">
+                </div>
+                <div class="row justify-content-center">
+                    <button type="button" id="acceder" class="btn m-3 fw-bold" style="width: 50%; background-color: #20FC8F;">
+                        ACCEDER
+                    </button>
+                </div>
+                <div class="row m-2">
+                    <p class="fs-6">¿Olvidaste tu contraseña? Haz click <a href="mailto: heandsheofi@gmail.com?subject=Recuperar contraseña&body=Olvidé mi contraseña.">aqui</a></p>
+                </div>
+            </div>
+        </div>
+        <footer  class="text-center" id="direccion" style="background-color: #ffe6e6;">
+            <div class="row m-0 p-0">
+                <div class="col">
+                    <p>
+                        Bosques de África #144-A, Colonia Bosques de Aragón
+                        <br>
+                        Nezahualcóyotl, Estado de México
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+    
+    <script src='https://ginelife-mx.herokuapp.com/public/JS/Login.js'></script>
+</html>
+````
+***
