@@ -1,5 +1,5 @@
 Aunque se trata de archivos HTML, el motor de plantillas Velocity utiliza archivos .vm; Las plantillas utilizadas en el inicio de sesión son:
-### [Login.vm](#)
+### [Login.vm](https://github.com/lizardiOmar/78929/wiki/VM:-Iniciar-sesi%C3%B3n)
 ### [NoSesion.vm](#)
 ### [Mantenimiento.vm](#)
 ### [Main.vm](#)
