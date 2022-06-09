@@ -14,7 +14,7 @@ FACULTAD DE ESTADÍSTICA E INFORMÁTICA - LICENCIATURA EN TECNOLOGÍAS COMPUTACI
 # SUMARIO POR CASO DE USO
 ## 01: Iniciar sesión
 ### [Java](https://github.com/lizardiOmar/78929/wiki/Java:-01-Iniciar-sesi%C3%B3n)
-### [HTML](#)
+### [HTML](https://github.com/lizardiOmar/78929/wiki/HTML:-01-Iniciar-sesi%C3%B3n)
 ### [CSS](#)
 ### [JavaScript](#)
 ### [PostgreSQL](#)
