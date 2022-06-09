@@ -7,7 +7,7 @@
 
 # SUMARIO POR CASO DE USO
 ## 01: Iniciar sesión
-### [Java](#)
+### [Java](https://github.com/lizardiOmar/78929/wiki/Java:-01-Iniciar-sesi%C3%B3n)
 ### [HTML](#)
 ### [CSS](#)
 ### [JavaScript](#)
