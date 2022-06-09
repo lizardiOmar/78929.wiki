@@ -27,9 +27,7 @@ FACULTAD DE ESTADÍSTICA E INFORMÁTICA - LICENCIATURA EN TECNOLOGÍAS COMPUTACI
 ## 03: Registrar un paciente
 ### [Java](#)
 ### [HTML](#)
-### [CSS](#)
 ### [JavaScript](#)
-### [PostgreSQL](#)
 ## 04: Registrar una cita
 ### [Java](#)
 ### [HTML](#)
