@@ -21,9 +21,7 @@ FACULTAD DE ESTADÍSTICA E INFORMÁTICA - LICENCIATURA EN TECNOLOGÍAS COMPUTACI
 ## 02: Cerrar sesión
 ### [Java](https://github.com/lizardiOmar/78929/wiki/POST:-Cerrar-sesi%C3%B3n)
 ### [HTML](#)
-### [CSS](#)
 ### [JavaScript](https://github.com/lizardiOmar/78929/wiki/JavaScript:-Cerrar-sesi%C3%B3n)
-### [PostgreSQL](#)
 ## 03: Registrar un paciente
 ### [Java](#)
 ### [HTML](#)
