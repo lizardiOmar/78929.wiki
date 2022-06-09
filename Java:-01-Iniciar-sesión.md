@@ -3,5 +3,5 @@
 ## [GET: Login](https://github.com/lizardiOmar/78929/wiki/GET:-Login)
 ## [GET: Ginelife](https://github.com/lizardiOmar/78929/wiki/GET:-Ginelife)
 ## [DB: Conexión](https://github.com/lizardiOmar/78929/wiki/DB:-Conexi%C3%B3n)
-## [OBJ: Ginecóloga](#)
+## [OBJ: Ginecóloga](https://github.com/lizardiOmar/78929/wiki/OBJ:-Ginec%C3%B3loga)
 ## [DAO: Ginecóloga](#)
